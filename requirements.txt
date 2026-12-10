@@ -1,0 +1,12 @@
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+seaborn==0.13.2
+scikit-learn==1.7.2
+
+# Optional GPU acceleration (CuPy).
+# This code auto-detects CuPy and falls back to NumPy (CPU) if not installed.
+# Tested with cupy-cuda12x==14.1.1 on CUDA 12.x.
+# Install the wheel that matches YOUR CUDA version:
+#   CUDA 11.x:  pip install cupy-cuda11x
+#   CUDA 12.x:  pip install cupy-cuda12x

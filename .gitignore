@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Results & data
+results/
+data/demo/
+*.png
+*.svg
+*.npy
+*.npz
+*.pkl
+*.xlsx
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+setup.sh

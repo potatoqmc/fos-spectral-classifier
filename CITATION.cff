@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "FOS-Spectral-Classifier"
+authors:
+  - family-names: Qi
+    given-names: Mingchen
+  - family-names: Zhang
+    given-names: Xuejie
+  - family-names: Liu
+    given-names: Haotian
+  - family-names: Chin
+    given-names: Lip Ket
+  - family-names: Chen
+    given-names: Chia-Hung
+preferred-citation:
+  type: article
+  title: "Frequency-encoded optical scattering microfluidics for rapid and sensitive bacterial profiling"
+  authors:
+    - family-names: Qi
+      given-names: Mingchen
+    - family-names: Zhang
+      given-names: Xuejie
+    - family-names: Liu
+      given-names: Haotian
+    - family-names: Chin
+      given-names: Lip Ket
+    - family-names: Chen
+      given-names: Chia-Hung
+  journal: "Biosensors and Bioelectronics"
+  year: 2025
+  # doi: "to be added upon acceptance"
